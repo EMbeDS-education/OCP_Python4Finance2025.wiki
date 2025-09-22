@@ -13,7 +13,7 @@ You have four options:
 > Used Jupyter notebooks will be made available with suitable links 
 > - [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/notebooks/intro.ipynb)
 
-## Install Visual Studio Code (Option 1)
+## Install Visual Studio Code (Option 1 - SUGGESTED)
 1. Visit the download page of Visual Studio Code https://code.visualstudio.com/Download
 1. Download and install the right distribution
 1. Open Visual Studio Code, 
