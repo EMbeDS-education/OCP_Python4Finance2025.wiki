@@ -6,7 +6,7 @@ You have four options:
 1. __Install the open source free and standalone desktop application by Microsoft: Visual Studio Code [SUGGESTED]__
 2. Install the open source free and standalone desktop application for JupyterLab Desktop that already includes a Python environment:
 1. Install a standalone desktop application for JupyterLab that already includes a Python environment:
-2. Manually install Python and Jupyterlab [DEPRECATED]. 
+2. Manually install Python and Jupyterlab __[DEPRECATED]__. 
 
 ## Do not install anything, use Google Colab (Option 0)
 > You don't need any installation if you only use Colab<br/>
