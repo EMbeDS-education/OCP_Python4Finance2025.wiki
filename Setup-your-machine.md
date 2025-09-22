@@ -28,6 +28,7 @@ You have four options:
         - Generate code based on comments
         - Explain code
         - Debug and clean code, etc
+        - __[Read here for further details](https://code.visualstudio.com/docs/copilot/overview)__
 
 ## Install JupyterLab Desktop (Option 2)
 1. Visit the [JupyterLab Desktop](https://github.com/jupyterlab/jupyterlab-desktop)
