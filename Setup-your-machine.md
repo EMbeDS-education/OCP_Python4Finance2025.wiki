@@ -30,19 +30,18 @@ You have four options:
         - Debug and clean code, etc
         - __[Read here for further details](https://code.visualstudio.com/docs/copilot/overview)__
 
-<span style="color:red"> *some emphasized markdown text*
-   1. [Optional] It is convenient to install ipykernel and to add a new _kernel_ for this course. This will help you maintaining a clean Python installation
-      - Open a terminal/command prompt and move to a directory where you want to store configurations for this course (__not the code__): `cd the/directory/path`
-      - Create a new virtual environment: `python3 -m venv  env_py4fin_2025`
-      - Then activate it:
-         -	Linux/Mac: `source env_py4fin_2025/bin/activate`
-         -	Windows: `env_py4fin_2025\Scripts\activate`
-      - Install ipykernel: `python3 -m pip install ipykernel`
-      - Install a new kernel `python3 -m ipykernel install --user --name=env_py4fin_2025`
-      - Deactivate the virtual environment:
-         -	Linux/Mac: `deactivate`
-         -	Windows: `env_py4fin_2025\Scripts\deactivate.bat` 
-</span>
+   1. _[Optional] It is convenient to install ipykernel and to add a new _kernel_ for this course. This will help you maintaining a clean Python installation_
+      - _Open a terminal/command prompt and move to a directory where you want to store configurations for this course (__not the code__): `cd the/directory/path`_
+      - _Create a new virtual environment: `python3 -m venv  env_py4fin_2025`_
+      - _Then activate it:_
+         -	_Linux/Mac: `source env_py4fin_2025/bin/activate`_
+         -	_Windows: `env_py4fin_2025\Scripts\activate`_
+      - _Install ipykernel: `python3 -m pip install ipykernel`_
+      - _Install a new kernel `python3 -m ipykernel install --user --name=env_py4fin_2025`_
+      - _Deactivate the virtual environment:_
+         -	_Linux/Mac: `deactivate`_
+         -	_Windows: `env_py4fin_2025\Scripts\deactivate.bat`_ 
+
 
 ---
 ---
