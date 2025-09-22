@@ -26,14 +26,14 @@ You have two options:
 
 ## Install Python (Option 3.1)
 1. Visit the [download page of Python](https://www.python.org/downloads/release/python-3910/)
-2. Download the version 3.9.10 of Python for your machine
+2. Download the latest stable version of Python for your machine
 3. Install the downloaded package
     1. If requested, select 'Add Python to PATH'
     2. If requested, disable path length limit
 4. Test your Python installation
    1. Open a terminal (Unix, Mac OS) or command prompt (Windows - just search for cmd)
-   2. Type `python3 --version`. You should get: `Python 3.9.10`
-   3. Otherwise type `python --version`. You should get: `Python 3.9.10`
+   2. Type `python3 --version`. You should get: `Python 3.x.yy` _(depending on the installed version)_
+   3. Otherwise type `python --version`. You should get: `Python 3.x.yy`
       * _NOTE: In the rest of this page we will refer as `python3` to either `python` or `python3` as used in these steps_
    4. Restart your machine
 
@@ -44,15 +44,15 @@ You have two options:
    * [Optional] Update pip if a warning is provided typing `python3 -m pip install --upgrade pip`
 3. [Optional] It is convenient to install ipykernel and to add a new _kernel_ for this course. This will help you maintaining a clean Python installation
    1. Open a terminal/command prompt and move to a directory where you want to store configurations for this course (__not the code__): `cd the/directory/path`
-   3. Create a new virtual environment: `python3 -m venv  env_py4fin_2024`
+   3. Create a new virtual environment: `python3 -m venv  env_py4fin_2025`
    4. Then activate it:
-      -	Linux/Mac: `source env_py4fin_2024/bin/activate`
-      -	Windows: `env_py4fin_2024\Scripts\activate`
+      -	Linux/Mac: `source env_py4fin_2025/bin/activate`
+      -	Windows: `env_py4fin_2025\Scripts\activate`
    5. Install ipykernel: `python3 -m pip install ipykernel`
-   6. Install a new kernel `python3 -m ipykernel install --user --name=env_py4fin_2024`
+   6. Install a new kernel `python3 -m ipykernel install --user --name=env_py4fin_2025`
    7. Deactivate the virtual environment:
       -	Linux/Mac: `deactivate`
-      -	Windows: `env_py4fin_2024\Scripts\deactivate.bat` 
+      -	Windows: `env_py4fin_2025\Scripts\deactivate.bat` 
 
 4. [Optional] Install additional useful jupyter-lab extension
    1. Install a spell-checker for Markdown cells
