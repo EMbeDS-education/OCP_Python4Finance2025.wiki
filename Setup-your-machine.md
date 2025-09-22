@@ -1,7 +1,12 @@
-This page explains how to install Python and the JupyterLab editor on your machine.
-You have two options:
-1. install a standalone desktop application for JupyterLab that already includes a Python environment:
-2. manually install Python and Jupyterlab. 
+This page explains how to install Python and an editor for 'jupyter notebooks'
+- Where a notebook is a collection of code and presentation material
+
+You have four options:
+0. Do not install anything, and you Google colab
+1. __Install the open source free and standalone desktop application by Microsoft: Visual Studio Code [SUGGESTED]__
+2. Install the open source free and standalone desktop application for JupyterLab Desktop that already includes a Python environment:
+1. Install a standalone desktop application for JupyterLab that already includes a Python environment:
+2. Manually install Python and Jupyterlab [DEPRECATED]. 
 
 ## Do not install anything, use Google Colab (Option 0)
 > You don't need any installation if you only use Colab<br/>
@@ -80,3 +85,14 @@ At this point, you can start jupyter-lab in __any directory of your choice__, cr
 ![Hello, world!](https://github.com/EMbeDS-education/SNS-IProML2021/raw/main/HelloWorldBefore.png)
 6. Click on the Run icon (the gray triangle above the editor). You should get:
 ![Hello, world!](https://github.com/EMbeDS-education/SNS-IProML2021/raw/main/HelloWorldAfter.png)
+
+
+
+
+
+
+
+
+
+
+
