@@ -21,6 +21,13 @@ You have four options:
       - ![Install python and jupyter support](https://github.com/EMbeDS-education/IProML-GSSI-20232024/raw/main/InstallVisualStudioCode.png)
    1. Install both Python and Jupyter
    1. You should now be good to go
+   1. You may also want to install
+      - GitHub Copilot
+      - GitHub Copilot chat
+      - This will make your editor integrated with Microsoft Copilot to
+        - Generate code based on comments
+        - Explain code
+        - Debug and clean code, etc
 
 ## Install JupyterLab Desktop (Option 2)
 1. Visit the [JupyterLab Desktop](https://github.com/jupyterlab/jupyterlab-desktop)
