@@ -30,6 +30,18 @@ You have four options:
         - Debug and clean code, etc
         - __[Read here for further details](https://code.visualstudio.com/docs/copilot/overview)__
 
+   1. [Optional] It is convenient to install ipykernel and to add a new _kernel_ for this course. This will help you maintaining a clean Python installation
+   1. Open a terminal/command prompt and move to a directory where you want to store configurations for this course (__not the code__): `cd the/directory/path`
+   3. Create a new virtual environment: `python3 -m venv  env_py4fin_2025`
+   4. Then activate it:
+      -	Linux/Mac: `source env_py4fin_2025/bin/activate`
+      -	Windows: `env_py4fin_2025\Scripts\activate`
+   5. Install ipykernel: `python3 -m pip install ipykernel`
+   6. Install a new kernel `python3 -m ipykernel install --user --name=env_py4fin_2025`
+   7. Deactivate the virtual environment:
+      -	Linux/Mac: `deactivate`
+      -	Windows: `env_py4fin_2025\Scripts\deactivate.bat` 
+
 ## Install JupyterLab Desktop (Option 2)
 1. Visit the [JupyterLab Desktop](https://github.com/jupyterlab/jupyterlab-desktop)
 2. Download the version for your machine
@@ -56,17 +68,7 @@ You have four options:
 2. Install jupyter typing `python3 -m pip install jupyterlab`
    * [Optional] Update pip if a warning is provided typing `python3 -m pip install --upgrade pip`
 3. [Optional] It is convenient to install ipykernel and to add a new _kernel_ for this course. This will help you maintaining a clean Python installation
-   1. Open a terminal/command prompt and move to a directory where you want to store configurations for this course (__not the code__): `cd the/directory/path`
-   3. Create a new virtual environment: `python3 -m venv  env_py4fin_2025`
-   4. Then activate it:
-      -	Linux/Mac: `source env_py4fin_2025/bin/activate`
-      -	Windows: `env_py4fin_2025\Scripts\activate`
-   5. Install ipykernel: `python3 -m pip install ipykernel`
-   6. Install a new kernel `python3 -m ipykernel install --user --name=env_py4fin_2025`
-   7. Deactivate the virtual environment:
-      -	Linux/Mac: `deactivate`
-      -	Windows: `env_py4fin_2025\Scripts\deactivate.bat` 
-
+   - Follow the instructions given in the Visual Studio Code part of this page
 4. [Optional] Install additional useful jupyter-lab extension
    1. Install a spell-checker for Markdown cells
       - `python3 -m pip install jupyter_contrib_nbextensions`
