@@ -50,7 +50,7 @@ You have four options:
 2. Write `print('Hello, World!')` in the first cell of the notebook as shown in the screenshot below.
 3. Click on the _play_ triangle on the left of the cell, and select `Select Another Kernel`, and then `Python environments` and pick one from the obtained list (e.g., Python 3.x.yy)
 4. The python command will be executed printing `Hello, World` after the cell  
-   - ![A screenshot of VSC after execution](https://raw.githubusercontent.com/EMbeDS-education/OCP_Python4Finance2025/main/vscExecuted.png)
+   - ![A screenshot of VSC after execution](https://raw.githubusercontent.com/EMbeDS-education/OCP_Python4Finance2025/main/vscExecuted2.png)
 
 
 ---
