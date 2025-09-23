@@ -42,15 +42,28 @@ You have four options:
          -	_Linux/Mac: `deactivate`_
          -	_Windows: `env_py4fin_2025\Scripts\deactivate.bat`_ 
 
+### Test your system - Case Visual Studio Code
+1. Open Visual Studio Code, 
+2. Click on `New File`, and select `Jupyter Notebook`. This will create a new file `.ipynb`
+   - ![A screenshot of VSC](https://raw.githubusercontent.com/EMbeDS-education/OCP_Python4Finance2025/main/vsc.png)
+
+2. Write `print('Hello, World!')` in the first cell of the notebook as shown in the screenshot below.
+3. Click on the _play_ triangle on the left of the cell, and select `Select Another Kernel`, and then `Python environments` and pick one from the obtained list (e.g., Python 3.x.yy)
+4. The python command will be executed printing `Hello, World` after the cell  
+   - ![A screenshot of VSC after execution](https://raw.githubusercontent.com/EMbeDS-education/OCP_Python4Finance2025/main/vscExecuted.png)
+
 
 ---
 ---
+
 ## Install JupyterLab Desktop (Option 2)
 1. Visit the [JupyterLab Desktop](https://github.com/jupyterlab/jupyterlab-desktop)
 2. Download the version for your machine
 3. Install the downloaded package
 4. JupyterLab Desktop can be launched from the GUI of your operating system by clicking the application's icon, or by double clicking on a .ipynb file!
 
+---
+---
 
 ## Install Python (Option 3.1)
 1. Visit the [download page of Python](https://www.python.org/downloads/release/python-3910/)
@@ -88,7 +101,7 @@ At this point, you can start jupyter-lab in __any directory of your choice__, cr
 
 > ![Install the spell-checker](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20232024/raw/main/PDAI/jupyterlab_spell_checker.png)
 
-## Test your system - Case jupyter lab
+### Test your system - Case jupyter lab
 1. Open a terminal/command prompt
 2. Launch jupyter typing `jupyter-lab` or `python -m jupyterlab` or  `python3 -m jupyterlab`
 3. A web browser should open showing something like
