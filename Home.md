@@ -17,7 +17,7 @@ These classes can be divided in two macro topics:
 > - In order to accomodate constraints on the schedule, such 6 hours have been collapsed in 2 classes in this edition
 ---
 
-## Get the _slides_ (JupyterLab notebooks) used in class
+## Get the _slides_ (Jupyter notebooks) used in class
 - And test your learning process with the online auto-testing coding assignments!
 
 
