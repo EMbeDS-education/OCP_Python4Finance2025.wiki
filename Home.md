@@ -8,7 +8,7 @@ These classes can be divided in two macro topics:
   - Introduction to python
   - Towards more complex code: Data structures and algorithms
   - Towards higher quality code: Modularization and object-oriented programming
-- Classes 3,4: Advanced Libraries for data manipulation/visualization
+- Classes 3, 4: Advanced Libraries for data manipulation/visualization
   - Numpy and its _arrays_: the python library for numerical computation
   - Pandas and its _dataframes_: the python library for tabular data
 
