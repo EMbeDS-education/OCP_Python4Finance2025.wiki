@@ -1,4 +1,3 @@
----
 <img src="https://github.com/EMbeDS-education/OCP_Python4Finance2024/blob/main/jupyter/jupyterNotebooks/images/POLIMI.png" width="700">
 
 ---
