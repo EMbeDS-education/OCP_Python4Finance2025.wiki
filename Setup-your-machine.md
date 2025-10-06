@@ -30,18 +30,24 @@ You have four options:
         - Debug and clean code, etc
         - __[Read here for further details](https://code.visualstudio.com/docs/copilot/overview)__
 
-   1. _[Optional] It is convenient to install ipykernel and to add a new _kernel_ for this course. This will help you maintaining a clean Python installation_
-      - _At the bottom of Visual Studio Code you should find a menu with POBLEMS, OUTPUT, DEBUG CONSOL, TERMINAL..._ 
-      - _Click on the tab terminal. Navigate to a directory where you want to store configurations for this course (__not the code__, but any library installed): `cd the/directory/path`_
-      - _Create a new virtual environment: `python3 -m venv  env_py4fin_2025`_
-      - _Then activate it:_
-         -	_Linux/Mac: `source env_py4fin_2025/bin/activate`_
-         -	_Windows: `env_py4fin_2025\Scripts\activate`_
-      - _Install ipykernel: `python -m pip install ipykernel`_
-      - _Install a new kernel `python -m ipykernel install --user --name=env_py4fin_2025`_
-      - _Deactivate the virtual environment:_
-         -	_Linux/Mac: `deactivate`_
-         -	_Windows: `env_py4fin_2025\Scripts\deactivate.bat`_ 
+   1. _[Optional] It is convenient to install ipykernel and to add a new _kernel_ for this course. This will help you maintaining a clean Python installation_ _You can do it in an easier way, or in a more complex/advanced way_
+      - _EASIER WAY_
+         - Click on Select Kernel in the top right of Visual Studio Code. Pick Select Another Kernel, Python Environments, Create Python Environment, Venv .... 
+         - Now pick the suggested Python installation. A virtual environment .venv should be installed. Now you can select it by clicking again in Select Another Kernel, Select a Python Environment, and pick .venv
+      - _ADVANCED more complex WAY_ 
+         - _At the bottom of Visual Studio Code you should find a menu with POBLEMS, OUTPUT, DEBUG CONSOL, TERMINAL..._ 
+         - _Click on the tab terminal. Navigate to a directory where you want to store configurations for this course (__not the code__, but any library installed): `cd the/directory/path`_
+         - _Create a new virtual environment: `python -m venv  env_py4fin_2025`_
+         - _Then activate it:_
+            -	_Linux/Mac: `source env_py4fin_2025/bin/activate`_
+            -	_Windows: `env_py4fin_2025\Scripts\activate`_
+         - _Install ipykernel: `python -m pip install ipykernel`_
+         - _Install a new kernel `python -m ipykernel install --user --name=env_py4fin_2025`_
+         - _Deactivate the virtual environment:_
+            -	_Linux/Mac: `deactivate`_
+            -	_Windows: `env_py4fin_2025\Scripts\deactivate.bat`_ 
+         - _Now, click on Select Kernel in the top right of Visual Studio Code. Pick Select Another Kernel, Jupyter Kernel. Click on the refersh arrow, and the newly created kernel should appear_
+
 
 ### Test your system - Case Visual Studio Code
 1. Open Visual Studio Code, 
