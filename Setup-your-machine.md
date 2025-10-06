@@ -37,8 +37,8 @@ You have four options:
       - _Then activate it:_
          -	_Linux/Mac: `source env_py4fin_2025/bin/activate`_
          -	_Windows: `env_py4fin_2025\Scripts\activate`_
-      - _Install ipykernel: `python3 -m pip install ipykernel`_
-      - _Install a new kernel `python3 -m ipykernel install --user --name=env_py4fin_2025`_
+      - _Install ipykernel: `python -m pip install ipykernel`_
+      - _Install a new kernel `python -m ipykernel install --user --name=env_py4fin_2025`_
       - _Deactivate the virtual environment:_
          -	_Linux/Mac: `deactivate`_
          -	_Windows: `env_py4fin_2025\Scripts\deactivate.bat`_ 
