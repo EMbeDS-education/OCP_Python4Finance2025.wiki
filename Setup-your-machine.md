@@ -31,7 +31,8 @@ You have four options:
         - __[Read here for further details](https://code.visualstudio.com/docs/copilot/overview)__
 
    1. _[Optional] It is convenient to install ipykernel and to add a new _kernel_ for this course. This will help you maintaining a clean Python installation_
-      - _Open a terminal/command prompt and move to a directory where you want to store configurations for this course (__not the code__): `cd the/directory/path`_
+      - _At the bottom of Visual Studio Code you should find a menu with POBLEMS, OUTPUT, DEBUG CONSOL, TERMINAL..._ 
+      - _Click on the tab terminal. Navigate to a directory where you want to store configurations for this course (__not the code__, but any library installed): `cd the/directory/path`_
       - _Create a new virtual environment: `python3 -m venv  env_py4fin_2025`_
       - _Then activate it:_
          -	_Linux/Mac: `source env_py4fin_2025/bin/activate`_
